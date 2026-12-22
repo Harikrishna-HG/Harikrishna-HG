@@ -22,14 +22,6 @@ A multi-tenant platform for student registration, exam scheduling, online fee pa
 - **My contribution:** Largest contributor by commits in a team project. My work includes result import and publishing, tenant isolation, account lockout, payment validation and database indexing.
 - **Links:** [Live system](https://examv2.fwu.edu.np/)
 
-### Sankalp Khabar
-
-A bilingual Nepali and English news portal with editorial publishing, reader accounts and advertisement management.
-
-- **Built with:** Laravel, MySQL, Blade, Bootstrap, Apache on Ubuntu
-- **My contribution:** Built and deployed the portal for Sankalp Media Pvt. Ltd.
-- **Links:** [Live site](https://www.sankalpkhabar.com/)
-
 ### FWU Central E-Library
 
 A web application for submitting, approving, searching and reading academic projects and documents.
@@ -45,14 +37,6 @@ Invoicing, payments, expenses, purchasing and profit-and-loss reporting for smal
 - **Built with:** PHP, Laravel 12, Blade, Pest
 - **My contribution:** Sole committer. Includes permission-based access, an append-only audit log, PDF invoices and automated tests.
 - **Links:** [Source code](https://github.com/Harikrishna-HG/Accounting-System)
-
-### Gautam Store
-
-An e-commerce storefront with session authentication, stock reservation and tests for both the API and the interface.
-
-- **Built with:** TypeScript, React, Express, MongoDB, Vitest
-- **My contribution:** Sole committer. Rebuilt an earlier JavaScript version as a typed application.
-- **Links:** [Source code](https://github.com/Harikrishna-HG/Gautam_Store) · [Live demo](https://gautam-store.vercel.app)
 
 ## Research interests
 
