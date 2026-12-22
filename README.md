@@ -28,7 +28,7 @@ A web application for submitting, approving, searching and reading academic proj
 
 - **Built with:** C#, ASP.NET Core Razor Pages, Entity Framework Core, SQL Server
 - **My contribution:** Sole committer. Covers the approval workflow, role-based authorization, search and PDF viewing.
-- **Links:** [Source code](https://github.com/Harikrishna-HG/Documents.Repository)
+- **Links:** [Source code](https://github.com/Harikrishna-HG/fwu-e-library)
 
 ### Accounting System
 
@@ -36,7 +36,7 @@ Invoicing, payments, expenses, purchasing and profit-and-loss reporting for smal
 
 - **Built with:** PHP, Laravel 12, Blade, Pest
 - **My contribution:** Sole committer. Includes permission-based access, an append-only audit log, PDF invoices and automated tests.
-- **Links:** [Source code](https://github.com/Harikrishna-HG/Accounting-System)
+- **Links:** [Source code](https://github.com/Harikrishna-HG/laravel-accounting-system)
 
 ## Research interests
 
