@@ -96,6 +96,7 @@ Tested the university's integration with the University Grants Commission's nati
 
 ### Training and activities
 
+- General Member, Nepalese Society of Student Researchers (NSSR)
 - Python and AI/ML training, Broadway Infosys
 - Workshop on Artificial Intelligence, Central Department of CSIT, Far Western University, 2025
 - Aspire Leaders Program, Aspire Institute
